@@ -1,8 +1,10 @@
-# Melanie Lab
+# Meditation paper atlas
 
-Personal research pipeline: **PDFs → extracted text → sentence embeddings → 2D map (UMAP) + clusters (HDBSCAN) → Obsidian notes and links**, with optional **Anthropic Claude** steps for summaries, cluster labels, and cross-paper analysis.
+Personal research pipeline for a corpus of meditation and sound-healing papers: **PDFs → extracted text → sentence embeddings → 2D UMAP map + HDBSCAN clusters → Obsidian notes**, with optional Anthropic Claude steps for summaries, cluster labels, and cross-paper writeups.
 
----
+Exploring a folder of papers as a map, not a reading list: similar work sits together, clusters get labels, and notes land in Obsidian so you can follow links instead of rereading everything.
+
+PDFs are not included. You add them under `pdfs/` locally; those folders are gitignored.
 
 ## Prerequisites
 
